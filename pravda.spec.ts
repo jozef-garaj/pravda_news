@@ -12,5 +12,6 @@ await page.getByText('Súhlasím').first().click();
 
   // clicks on "Najnovšie správy" (recent news)
 await page.getByRole('link', { name: 'Najnovšie správy' }).click();
+
 });
 
